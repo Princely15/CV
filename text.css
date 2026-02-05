@@ -2,8 +2,18 @@ title{
     text-align: center;
     color: black;
 }
+body{
+    margin: 0px;
+}
+main{
+    margin-left: 50px;
+    margin-right: 1000px;
+    background-color: cornsilk
+ }
 h1{
     text-align: center;
+    background-color: darkgrey;
+    padding: 10px;
 }
 .Navbar ul{
     text-decoration: none;
@@ -33,4 +43,13 @@ h1{
     text-align: center;
     color: goldenrod;
  }
- 
+ h3{
+    color: red;
+ }
+ article{
+    width: 30%;
+    float: right;
+    padding: 1px;
+    background-color: skyblue
+    
+ }
