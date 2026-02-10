@@ -6,7 +6,7 @@ body{
     margin: 0px;
 }
 main{
-    margin-left: 50px;
+    margin-left: 0px;
     margin-right: 1000px;
     background-color: cornsilk
  }
@@ -44,7 +44,7 @@ h1{
     color: goldenrod;
  }
  h3{
-    color: red;
+    color: palevioletred;
  }
  article{
     width: 30%;
@@ -53,3 +53,6 @@ h1{
     background-color: skyblue
     
  }
+section{
+    margin: 40px;
+}
